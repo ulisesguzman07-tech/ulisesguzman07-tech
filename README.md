@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hola 👋 Soy Ulises Guzmán
 
-<!--
-**ulisesguzman07-tech/ulisesguzman07-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Informática Biomédica en DUOC UC.
 
-Here are some ideas to get you started:
+📊 Me especializo en Data Analytics, Business Intelligence y Salud Digital.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mi objetivo es desarrollar soluciones basadas en datos que contribuyan a mejorar la toma de decisiones y los procesos en organizaciones de salud.
+
+## Sobre mí
+
+- 📈 Interesado en Data Analytics y Business Intelligence.
+- 🏥 Apasionado por la Salud Digital y la interoperabilidad clínica.
+- 💡 Disfruto transformar datos en información útil para la toma de decisiones.
+- 🚀 Actualmente construyendo un portafolio enfocado en Healthcare Analytics.
+
+- ## 🚀 Actualmente
+
+- 📚 Harvard CS50 SQL
+- 🏥 Diseñando Healthcare SQL Analytics
+- 💻 Construyendo mi portafolio profesional
+- 📖 Preparando mi práctica profesional y proyecto de título
+
+- ## 📬 Contacto
+
+📧 correo: ulises.guzman.07@gmail.com
+
+💼 LinkedIn: www.linkedin.com/in/ulises-guzman-cabezas
+
+📍 Santiago, Chile
